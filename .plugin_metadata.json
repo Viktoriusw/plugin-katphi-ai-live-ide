@@ -1,0 +1,9 @@
+{
+  "plugin_id": "ai_live_ide",
+  "installed_at": "2026-07-29T21:49:15.329298",
+  "checksum": "0f658ce7b5ebd4fd8a33688a304b4436fdd9137ec099ca8c488748124170cebd",
+  "size_bytes": 44842,
+  "file_count": 6,
+  "source": "backend",
+  "version": "1.1.0"
+}

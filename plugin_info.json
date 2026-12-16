@@ -1,0 +1,72 @@
+{
+  "id": "ai_live_ide",
+  "name": "AI Live IDE",
+  "description": "IDE en vivo con asistente IA tipo Cursor/Copilot: editor Monaco, vista previa instantánea (HTML/CSS/JS), chat IA con 11 modelos de Hugging Face y generación de proyectos multi-archivo. El plugin estrella de Katphi.",
+  "version": "1.1.1",
+  "author": "Katphi Team",
+  "category": "developer_tools",
+  "tags": [
+    "ide",
+    "editor",
+    "ai",
+    "huggingface",
+    "qwen",
+    "monaco",
+    "live-preview",
+    "developer",
+    "chat",
+    "copilot",
+    "cursor"
+  ],
+  "price": 0,
+  "currency": "EUR",
+  "billing_cycle": "free",
+  "trial_days": 0,
+  "features": [
+    "Editor Monaco profesional embebido (mismo motor que VS Code)",
+    "Live Preview simultáneo (HTML, CSS, JavaScript)",
+    "Chat IA conversacional tipo Cursor/Copilot con streaming",
+    "Selector de 11 modelos de Hugging Face (Qwen3-Coder, Kimi K2.7 Code, DeepSeek V3.2, GLM-4.7, gpt-oss, Llama 3.3, Gemma 3…)",
+    "Generación multi-archivo: la IA modifica varios ficheros en un solo prompt",
+    "Sistema de revisión y aplicación de cambios con diff lado a lado",
+    "Contexto del proyecto completo recolectado automáticamente",
+    "Asistente IA para edición de código (Hugging Face Qwen3-Coder)",
+    "Detección automática de lenguaje por extensión",
+    "Apertura de proyectos completos con árbol de ficheros",
+    "Auto-reload de la preview al guardar (QFileSystemWatcher)",
+    "Tema oscuro consistente con Katphi Browser",
+    "Atajos de teclado: Ctrl+S guardar, Ctrl+Shift+I IA edita, Ctrl+L chat, F5 recargar"
+  ],
+  "free_features": [],
+  "premium_features": [
+    "ai_code_edit",
+    "ai_chat",
+    "live_preview",
+    "project_open",
+    "save_file"
+  ],
+  "requirements": {
+    "min_browser_version": "1.0.0",
+    "dependencies": [
+      "requests"
+    ]
+  },
+  "permissions": [
+    "file_system",
+    "web_access",
+    "ai_inference"
+  ],
+  "icon": "🧠",
+  "premium": false,
+  "compatibility": ">=1.0.0",
+  "screenshots": [],
+  "changelog": {
+    "1.0.0": "Versión inicial: Monaco Editor + Live Preview + asistente IA con Hugging Face",
+    "1.1.0": "Chat IA conversacional tipo Cursor/Copilot: selector de modelos HF, streaming, generación multi-archivo y diff/apply",
+    "1.1.1": "Catálogo de modelos actualizado: 8 de los 12 anteriores ya no los ofrece Hugging Face y el chat respondía «Error» sin más. Nuevo modelo por defecto Qwen3-Coder 30B; los errores del modelo se muestran en el chat."
+  },
+  "support": {
+    "email": "vicrosdev@proton.me",
+    "docs": "https://katphi.com"
+  }
+}
