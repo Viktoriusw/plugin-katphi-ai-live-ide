@@ -1,12 +1,12 @@
 # AI Live IDE
 
-Plugin premium para el navegador [Katphi](https://katphi.com).
+Plugin gratuito y de código abierto para el navegador [Katphi](https://katphi.com).
 
 | | |
 |---|---|
 | Identificador | `ai_live_ide` |
 | Versión | 1.1.1 |
-| Tipo | Premium (requiere licencia del backend de Katphi) |
+| Tipo | Gratuito (código abierto, MIT) |
 | Navegador mínimo | >=1.0.0 |
 
 IDE en vivo con asistente IA tipo Cursor/Copilot: editor Monaco, vista previa instantánea (HTML/CSS/JS), chat IA con +12 modelos de Hugging Face y generación de proyectos multi-archivo. El plugin estrella de Katphi.
@@ -29,7 +29,7 @@ IDE en vivo con asistente IA tipo Cursor/Copilot: editor Monaco, vista previa in
 
 ## Instalación
 
-Se instala desde la Plugin Store del navegador con una cuenta que tenga licencia. Este repositorio contiene la misma versión que distribuye la tienda.
+Se instala gratis desde la Plugin Store del navegador. Este repositorio contiene la misma versión que distribuye la tienda.
 
 ## Licencia
 

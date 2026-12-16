@@ -19,32 +19,15 @@
     "cursor"
   ],
   "price": 0,
-  "currency": "EUR",
-  "billing_cycle": "free",
   "trial_days": 0,
   "features": [
-    "Editor Monaco profesional embebido (mismo motor que VS Code)",
-    "Live Preview simultáneo (HTML, CSS, JavaScript)",
-    "Chat IA conversacional tipo Cursor/Copilot con streaming",
-    "Selector de 11 modelos de Hugging Face (Qwen3-Coder, Kimi K2.7 Code, DeepSeek V3.2, GLM-4.7, gpt-oss, Llama 3.3, Gemma 3…)",
-    "Generación multi-archivo: la IA modifica varios ficheros en un solo prompt",
-    "Sistema de revisión y aplicación de cambios con diff lado a lado",
-    "Contexto del proyecto completo recolectado automáticamente",
-    "Asistente IA para edición de código (Hugging Face Qwen3-Coder)",
-    "Detección automática de lenguaje por extensión",
-    "Apertura de proyectos completos con árbol de ficheros",
-    "Auto-reload de la preview al guardar (QFileSystemWatcher)",
-    "Tema oscuro consistente con Katphi Browser",
-    "Atajos de teclado: Ctrl+S guardar, Ctrl+Shift+I IA edita, Ctrl+L chat, F5 recargar"
-  ],
-  "free_features": [],
-  "premium_features": [
     "ai_code_edit",
     "ai_chat",
     "live_preview",
     "project_open",
     "save_file"
   ],
+  "free_features": [],
   "requirements": {
     "min_browser_version": "1.0.0",
     "dependencies": [
